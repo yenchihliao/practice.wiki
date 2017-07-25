@@ -12,10 +12,6 @@ as [shown](https://github.com/yenchihliao/practice/network) in network graph
 * point "2fc2164" is the result of git pull 
 * point "2ec0de2" is the result of git pull --rebase 
 
-git commit -a 
-
-    git add
-    git commit 
 
 git checkout -b 
 
