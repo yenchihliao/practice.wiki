@@ -13,10 +13,14 @@ as [shown](https://github.com/yenchihliao/practice/network) in network graph
 * point "2ec0de2" is the result of git pull --rebase 
 
 
-git checkout -b 
+following code create new branch and switch to it
 
-    git branch
-    git checkout
+    git checkout -b
+ 
+which equals to
+
+* git branch
+* git checkout
 
 showing all the branch both on local and remote device
 
