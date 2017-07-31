@@ -17,3 +17,8 @@ git checkout -b
 
     git branch
     git checkout
+
+showing all the branch both on local and remote device
+
+    git branch -a/--all
+
