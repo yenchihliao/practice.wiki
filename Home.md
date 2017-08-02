@@ -39,3 +39,9 @@ when trying to reverse a change that already push on GitHub
     git reset [last correct commitment]
     git push -f
 
+---
+
+delete a branch 
+
+    git branch -d <branch name>
+    git push origin -d <branch name>
